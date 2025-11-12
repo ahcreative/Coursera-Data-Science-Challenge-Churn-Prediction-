@@ -79,11 +79,3 @@ Final submission required two columns:
 </p>
 
 ---
-
-## 📈 Visual Example
-*(Sample chart from EDA phase)*
-
-```python
-sns.countplot(x="Churn", data=train_df)
-plt.title("Distribution of Churn in Training Data")
-plt.show()
